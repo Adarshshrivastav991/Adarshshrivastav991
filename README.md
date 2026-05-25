@@ -37,7 +37,7 @@ https://github.com/Adarshshrivastav991
 # 🌐 Connect
 
 <p align="center">
-<a href="https://linkedin.com/in/adarsh-shrivastava">
+<a href="https://www.linkedin.com/in/adarsh-shrivastava-931938301/">
 <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
 </a>
 
